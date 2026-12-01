@@ -1,6 +1,6 @@
 cask "abendrot" do
-  version "1.2.0"
-  sha256 "7351091dc3f3bcbc9c9760c501b0ca8d65cdbf9b2bbb9fb999ff0635a7f589da"
+  version "1.2.1"
+  sha256 "adc22e9f31c220e6b1c4bdaf267b9a45fad5dce089f2f020c68a61f306c4644b"
 
   url "https://github.com/matthewrball/abendrot/releases/download/v#{version}/Abendrot-#{version}.dmg"
   name "Abendrot"
